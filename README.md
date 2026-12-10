@@ -1,10 +1,6 @@
 # Rakesh_Peddikuppa_AI_For_Business_Portfolio
 Applied AI for Business Learning Portfolio – Hands-On Projects
 
-# Applied AI Solutions for Business and Technology
-
-**Name: Rakesh Peddikuppa**<br>
-
 ## Reflection
 
 Throughout this course, I gained a better understanding of artificial intelligence and machine learning and how these technologies can be applied to real-world business problems. I learned about classification, support vector machines, decision trees, dimensionality reduction, artificial neural networks, and natural language processing.<br>
